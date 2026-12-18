@@ -2,6 +2,18 @@
 
 [永联黑客松 · 19 项目录](https://github.com/cuic19053-hue/yonglian-ai-hackathon#projects) · [启动与演示](启动说明.md)
 
+## 演示视频
+
+**[▶ 观看演示 · 01:18](https://raw.githubusercontent.com/cuic19053-hue/yl-workforce/main/media/demo.mp4)**　四个缺岗，能补齐几个？
+
+[![点击观看 04 临时用工与排班 的演示视频](media/cover.jpg)](https://raw.githubusercontent.com/cuic19053-hue/yl-workforce/main/media/demo.mp4)
+
+00:00 模拟缺席　·　00:31 联合排班　·　00:52 锁定缺口
+
+1080p · 中文合成旁白与字幕 · 合成业务样例　[视频文件](https://github.com/cuic19053-hue/yl-workforce/blob/main/media/demo.mp4) · [SRT 字幕](media/demo.zh-CN.srt)
+
+## 动手试算
+
 **04 · 两处缺岗，后备只有一个人**　打开项目后按 Alt + T。给第三岗补入 YR024，再将 YR022 标为不可用。
 
 合成样例核对　最多补齐数依次为 2、3、2。每人最多承担一个同期岗位。试算可导出并在本机复算，不改写业务单据。
